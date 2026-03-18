@@ -1,0 +1,76 @@
+[
+  {
+    "slug": "ultrasound-cnn",
+    "title": "Classification of First Trimester Ultrasound Images using CNN",
+    "subtitle": "Fetal ultrasound image classification for CRL measurement and gestational age dating",
+    "problem": "Manual examination of fetal ultrasound is influenced by inter-observer variation, leading to errors in dating pregnancies and potential delay in diagnosing fetal growth disorders.",
+    "solution": "Transfer learning with a pre-trained ResNet50 Deep CNN to classify 11–13+6 weeks CRL fetal ultrasound images into correct and incorrect categories, plus a web app for sonographers to validate image accuracy.",
+    "techStack": ["TensorFlow", "Keras", "ResNet50", "Flask", "Python", "Heroku"],
+    "impact": "87% accuracy on training, validation, and test sets on real NHS data (900 CRL images); reduces inter-observer variation and supports accurate gestational age dating; published at AII2021 (Best Impact Award).",
+    "methodology": "ResNet50 with skip connections and tuned hyperparameters; compared segmented vs non-segmented image preprocessing; benchmarked against other state-of-the-art architectures; Flask web app with segmented and non-segmented model options.",
+    "challenges": "Inter-observer variability in labels, limited dataset size, clinical deployment and usability for sonographers.",
+    "links": {
+      "github": "https://github.com/RishiMSingh/Classification-of-ultrasound-images-using-CNN",
+      "demo": null,
+      "blog": null
+    },
+    "date": "2021",
+    "featured": true
+  },
+  {
+    "slug": "medrag",
+    "title": "MedRAG",
+    "subtitle": "Medical RAG Assistant",
+    "problem": "Clinicians and researchers need accurate, grounded answers from medical literature without hallucination.",
+    "solution": "Retrieval-augmented QA over medical literature with domain-specific chunking, embeddings, and safety checks.",
+    "techStack": ["LangChain", "OpenAI", "sentence-transformers", "Python", "FastAPI"],
+    "impact": "Improved retrieval recall on medical Q&A benchmarks; emphasizes evaluation and safety considerations.",
+    "methodology": "Semantic chunking, domain-tuned embeddings, reranker, and citation-backed generation.",
+    "challenges": "Long documents, medical terminology, and balancing recall with latency.",
+    "links": { "github": "https://github.com/RishiMSingh", "demo": null, "blog": null },
+    "date": "2024",
+    "featured": true
+  },
+  {
+    "slug": "fingpt-rag",
+    "title": "FinGPT-RAG",
+    "subtitle": "Financial Report Analysis AI",
+    "problem": "Analysts need to extract insights from long financial reports and 10-K filings efficiently.",
+    "solution": "Document understanding and extraction pipeline for financial reports with structured output.",
+    "techStack": ["LangChain", "PyTorch", "Hugging Face", "Python", "Docker"],
+    "impact": "Enables structured extraction and summarization for internal financial analysis workflows.",
+    "methodology": "Layout-aware chunking, table extraction, and entity-aware retrieval for financial documents.",
+    "challenges": "Tables, multi-page context, and domain-specific entities.",
+    "links": { "github": "https://github.com/RishiMSingh", "demo": null, "blog": null },
+    "date": "2024",
+    "featured": true
+  },
+  {
+    "slug": "quantanalytics-crew",
+    "title": "QuantAnalytics Crew",
+    "subtitle": "Multi-Agent Trading System",
+    "problem": "Quantitative research requires orchestration of data fetching, analysis, and signal generation.",
+    "solution": "Multi-agent system with specialized agents for data, analysis, and execution with tool use and reasoning.",
+    "techStack": ["CrewAI", "LangChain", "Python", "APIs", "Docker"],
+    "impact": "Demonstrates orchestration, tool use, and reasoning for automated research workflows.",
+    "methodology": "Role-based agents, shared context, and structured handoffs between data and analysis agents.",
+    "challenges": "Latency, cost control, and deterministic backtesting vs. agent behavior.",
+    "links": { "github": "https://github.com/RishiMSingh", "demo": null, "blog": null },
+    "date": "2024",
+    "featured": true
+  },
+  {
+    "slug": "envirovision",
+    "title": "EnviroVision",
+    "subtitle": "Satellite Image Classification",
+    "problem": "Environmental monitoring requires scalable classification of land use and change from satellite imagery.",
+    "solution": "Computer vision pipeline for satellite image classification with data augmentation and deployment.",
+    "techStack": ["PyTorch", "Torchvision", "Python", "AWS", "Docker"],
+    "impact": "Emphasizes CV, data pipelines, and real-world deployment considerations.",
+    "methodology": "CNN/vision backbone, custom dataloaders for geospatial data, and evaluation on public benchmarks.",
+    "challenges": "Class imbalance, multi-temporal alignment, and inference at scale.",
+    "links": { "github": "https://github.com/RishiMSingh", "demo": null, "blog": null },
+    "date": "2024",
+    "featured": false
+  }
+]

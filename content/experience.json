@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Software Engineer - ML",
+    "company": "AT&T",
+    "location": "Jersey City, NJ",
+    "start": "March 2025",
+    "end": "Current",
+    "highlights": [
+      "Built a multi-agent logistics orchestration system processing 500+ daily deliveries using chain-of-thought summarization and deterministic alert-to-communication routing, achieving ~85% faithfulness & reducing manual follow-ups by 40%",
+      "Built and deployed an automated data reconciliation bot using Django and Azure DevOps to ingest and process delivery data from external APIs, integrating with internal microservices and updating Oracle DB tables to improve reconciliation accuracy by 60%"
+    ]
+  },
+  {
+    "title": "Software Engineer - ML",
+    "company": "Citibank",
+    "location": "Jersey City, NJ",
+    "start": "July 2023",
+    "end": "February 2025",
+    "highlights": [
+      "Enhanced Citibank's Boycott Service by designing an NLP-based transaction classification solution using Random Forest, achieving 85% accuracy to automate trade escalation decisions",
+      "Built a KPI dashboard integrating Jira and Zephyr data for the U.S. Virtual Accounts Transformation, analyzing defect trends and Pareto patterns across 50 applications to guide milestone planning and reduce critical defect backlog by ~20%",
+      "Developed an automated Python data pipeline using Selenium to collect and normalize software inventory data; applied version-gap and distribution analysis to detect outdated tools, reducing identification and evaluation time by 92%"
+    ]
+  },
+  {
+    "title": "Data Science & Machine Learning Intern",
+    "company": "Xeni",
+    "location": "New York City, NY",
+    "start": "June 2022",
+    "end": "December 2022",
+    "highlights": [
+      "Designed and implemented A/B testing experiments to optimize the user interface, resulting in a 12% increase in new user acquisition through CTR and session duration",
+      "Developed a real-time customer analytics dashboard aggregating KPI data across 180 accounts; performed geographic segmentation and price-tier distribution analysis to uncover acquisition trends that informed pricing strategy and regional targeting"
+    ]
+  },
+  {
+    "title": "Teaching Assistant",
+    "company": "Stevens Institute of Technology",
+    "location": "Hoboken, NJ",
+    "start": "2022",
+    "end": "2023",
+    "highlights": [
+      "Conducted tutoring for CS556 Mathematical Foundations of Machine Learning, resulting in an average class grade of 86% across Linear Algebra, Calculus, Statistics & ML algorithms"
+    ]
+  }
+]

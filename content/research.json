@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Classification of First Trimester Ultrasound Images Using Deep Convolutional Neural Networks",
+    "authors": "R. Singh, M. Mahmud, L. Yovera",
+    "venue": "International Conference on Applied Intelligence and Informatics (AII 2021), vol. 1435, Springer Cham",
+    "year": "2021",
+    "link": "/papers/singh-2021-ultrasound-cnn-classification.pdf",
+    "code": "https://github.com/RishiMSingh/Classification-of-ultrasound-images-using-CNN",
+    "summary": "First-author work on transfer learning with ResNet50 to classify CRL fetal ultrasound images into correct and incorrect categories, reducing inter-observer variation for gestational age dating. 87% accuracy on NHS dataset of 900 images."
+  },
+  {
+    "title": "Identification of Crown and Rump in First-Trimester Ultrasound Images Using Deep Convolutional Neural Network",
+    "authors": "S. Sutton, M. Mahmud, R. Singh, L. Yovera",
+    "venue": "International Conference on Applied Intelligence and Informatics (AII 2022), vol. 1724, Springer Cham",
+    "year": "2022",
+    "link": null,
+    "code": null,
+    "summary": "Co-author work extending deep CNN approaches to identify crown and rump in first-trimester ultrasound images, supporting accurate CRL measurement and building on classification of correct vs. incorrect fetal ultrasound images."
+  }
+]
